@@ -1,0 +1,1 @@
+categorias = ['Proteina', 'Vegetal', 'Bebida', 'Carbohidrato']
